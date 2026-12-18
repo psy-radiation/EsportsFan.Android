@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Esports Fan",
+    "slug": "esports-fan",
+    "scheme": "esportsfan",
+    "version": "1.0.0",
+    "platforms": [
+      "android"
+    ],
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "org.esportsfan.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#FFFFFF"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "userInterfaceStyle": "automatic",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1e81594f-e992-4c2e-b9ec-1e24b32c1198"
+      }
+    },
+    "owner": "psy-radiation"
+  }
+}
